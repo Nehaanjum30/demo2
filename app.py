@@ -1,4 +1,4 @@
-x =input("enter the number")
+x =int(input("enter the number"))
 if x % 2 == 0:
     print("this is even number")
 else:
